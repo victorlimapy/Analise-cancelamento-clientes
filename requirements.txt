@@ -3,3 +3,4 @@ jupyther
 pandas
 plotly
 streamlit
+scipy
